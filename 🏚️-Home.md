@@ -1,4 +1,4 @@
-## ✈️ Go Together
+# ✈️ Go Together
 
 KDT3-Final Project Team6
 
