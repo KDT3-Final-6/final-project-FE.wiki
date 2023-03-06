@@ -10,5 +10,4 @@ https://www.notion.so/47aa53263b304aef97b87f9677554ecd?pvs=4
 
 # :post_office: 비즈니스 요구사항
 
-##목표
- 
+ ## 목표
