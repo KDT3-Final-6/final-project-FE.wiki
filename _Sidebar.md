@@ -1,4 +1,4 @@
-# 1. 🤗 홈
+# 1. 🏚️ 홈
 [홈으로 바로 가기](https://github.com/KDT3-Final-6/final-project-FE/wiki)
 
 # 2. [Team Convention](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention)
