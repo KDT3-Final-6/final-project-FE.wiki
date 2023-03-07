@@ -1,0 +1,12 @@
+# 1. 🤗 홈
+[홈으로 바로 가기](https://github.com/KDT3-Final-6/final-project-FE/wiki)
+
+# 2. [Team Convention](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention)
++ [commit convention](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#commit-convention)
++ [issue convention](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#issue-template)
++ [pull request convention](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#pull-request-template)
++ [issue 번호 활용법](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#issue-%EB%B2%88%ED%98%B8-%ED%99%9C%EC%9A%A9%EB%B2%95)
++ [code convention](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#code-convention)
+  + [EsLint](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#eslintrcjs)
+  + [Prettier](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#prettierrc)
+  + [tsconfig](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#tsconfigjson)
