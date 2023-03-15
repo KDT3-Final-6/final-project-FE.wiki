@@ -167,25 +167,32 @@ module.exports = {
 
 ## file-tree
 ```
-├─Github
-│  │  README.md
-│  ├─docs
-│  │      01-git-설치.md
-│  │      02-github-회원가입.md
-│  └─images
-│          demun-001.jpg
-│          demun-002.jpg
-├─Javascript
-│  │  README.md
-│  ├─docs
-│  └─images
-└─Sublimetext
-   │  README.md
-   │  Sublime Text 3.zip
-   ├─docs
-   │      01-프로그램-설치.md
-   │      02-플러그인-설치.md
-   └─images
-           demun-024.jpg
-           demun-025.jpg
+├─ public
+│  └─ images (이미지)
+├─ src
+│  ├─ api (api 폴더)
+│  ├─ assets
+│  ├─ components (컴포넌트 폴더)
+│  │  ├─ common (공통으로 사용 컴포넌트 폴더)
+│  │  │  ├─ Button.tsx
+│  │  │  └─ Input.tsx  
+│  │  │ 
+│  │  ├─ Footer.tsx
+│  │  └─ Header.tsx 
+│  │  
+│  ├─ constants (공통으로 사용할 상수 폴더)
+│  │  ├─ messages.ts (에러나 경고창에 띄울 메시지를 모아둔 파일)
+│  │  └─ pathConst.ts (경로를 객체로 저장한 파일)
+│  │
+│  ├─ interfaces (인터페이스(타입스크립트) 정의 폴더)
+│  │  ├─ login.ts (로그인 폼에 사용할 타입 정의)
+│  │  └─ signup.ts (회원가입 폼에 사용할 타입 정의) 
+│  │
+│  ├─ pages (페이지들을 모아둔 폴더)
+│  ├─ styles (글로벌 스타일 정의)
+│  └─ utils (공통으로 사용할 함수를 모아둔 폴더)
+│ 
+├─ App.tsx
+├─ main.tsx
+└─ router.tsx
 ```
