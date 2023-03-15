@@ -10,3 +10,4 @@
   + [EsLint](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#eslintrcjs)
   + [Prettier](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#prettierrc)
   + [tsconfig](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#tsconfigjson)
++ [File Tree](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#code-convention)
