@@ -13,5 +13,5 @@
   + [tsconfig](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#tsconfigjson)
 
 # 3. :recycle: 공통 컴포넌트 사용방법
-[바로가기](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components)
+[전체보기](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components)
 + [파일트리](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#파일트리)
