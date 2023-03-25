@@ -17,4 +17,4 @@
 + [파일트리](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#파일트리)
 + [인터페이스](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#인터페이스)
 + [컴포넌트](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#컴포넌트)
-+ [스타일컴포넌트](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#스타일컴포넌트)
++ [스타일컴포넌트](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#스타일-컴포넌트)
