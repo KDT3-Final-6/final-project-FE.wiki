@@ -12,5 +12,5 @@
   + [Prettier](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#prettierrc)
   + [tsconfig](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#tsconfigjson)
 
-# 3. 공통 컴포넌트 사용방법
+# 3. :paperclip: 공통 컴포넌트 사용방법
 [바로가기](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components)
