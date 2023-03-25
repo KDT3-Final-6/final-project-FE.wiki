@@ -11,3 +11,5 @@
   + [EsLint](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#eslintrcjs)
   + [Prettier](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#prettierrc)
   + [tsconfig](https://github.com/KDT3-Final-6/final-project-FE/wiki/Team-convention#tsconfigjson)
+
+# 3. 공통 컴포넌트 사용방법
