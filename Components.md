@@ -10,7 +10,7 @@
 <br/>
 
 ## 파일트리  `src/components/common/*` 
-<div><img src="https://i.ibb.co/jHg8BWR/2023-03-25-124800.png" border="0"></div>
+<div><img src="https://user-images.githubusercontent.com/64674174/227702165-96f6c683-6af6-4e74-9f0d-fdcb1916e02f.png" border="0"></div>
 
 - BarTypeItem.tsx: 가로 타입 카드 컴포넌트
   - 사용예시: 마이페이지 구매내역 `src/pages/Mypage/OrderList.tsx` :point_down:
@@ -30,7 +30,7 @@
 <br/>
 
 ## 인터페이스
-<img src="https://i.ibb.co/1dRMJc5/2023-03-25-124357.png" width="100%" border="0">
+<img src="https://user-images.githubusercontent.com/64674174/227702311-1e2a68c8-7b02-440b-bb56-2a68c7b85073.png" width="100%" border="0">
 
 - [필수] buttonType: 스타일 정의
 - [선택] width: 너비값
@@ -44,17 +44,18 @@
 
 > 모든 페이지 & 컴포넌트에 유동적으로 사용할 공통 컴포넌트 정의
 
-<img src="https://i.ibb.co/GTfhzC0/2023-03-25-124425.png" width="100%" border="0">
+<img src="https://user-images.githubusercontent.com/64674174/227702332-cc26f648-b6a2-45a8-9452-efa3322d05ed.png" width="100%" border="0">
 
 <br/><br/>
 
 - 적용예시 `src/components/common/BarTypeItem.tsx` :point_down:
-<img src="https://i.ibb.co/pzHw3G2/2023-03-25-134458.png" width="100%" border="0">
+<img src="https://user-images.githubusercontent.com/64674174/227702354-3d460559-8958-417e-9d8b-1d93356b7772.png" width="100%" border="0">
 
 <br/><br/>
 
 ## 스타일컴포넌트
-<img src="https://i.ibb.co/Y3RyXz5/2023-03-25-124544.png" width="100%" border="0">
+
+<img src="https://user-images.githubusercontent.com/64674174/227702367-9d031770-e433-4617-8cb2-4896570992e6.png" width="100%" border="0">
 
 - skyBlue: 시그니처 버튼
   - 사용예시: 상품 디테일 페이지 `src/components/productDetail/ProductInfo.tsx` :point_down:
