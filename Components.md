@@ -53,7 +53,7 @@
 
 <br/><br/>
 
-## 스타일 컴포넌트
+## 스타일컴포넌트
 <img src="https://i.ibb.co/Y3RyXz5/2023-03-25-124544.png" width="100%" border="0">
 
 - skyBlue: 시그니처 버튼
