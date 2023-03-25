@@ -29,7 +29,7 @@
 
 <br/>
 
-## 인터페이스
+## :skull: 인터페이스
 <img src="https://user-images.githubusercontent.com/64674174/227702311-1e2a68c8-7b02-440b-bb56-2a68c7b85073.png" width="100%" border="0">
 
 - [필수] buttonType: 스타일 정의
