@@ -9,7 +9,7 @@
 
 <br/>
 
-## :deciduous_tree: 파일트리  `src/components/common/*` 
+## 파일트리  `src/components/common/*` 
 <div><img src="https://i.ibb.co/jHg8BWR/2023-03-25-124800.png" border="0"></div>
 
 - BarTypeItem.tsx: 가로 타입 카드 컴포넌트
@@ -40,7 +40,7 @@
 
 <br/>
 
-## :walking: 컴포넌트
+## 컴포넌트
 
 > 모든 페이지 & 컴포넌트에 유동적으로 사용할 공통 컴포넌트 정의
 
@@ -51,7 +51,7 @@
 
 <br/>
 
-## :woman: 스타일 컴포넌트
+## 스타일 컴포넌트
 <img src="https://i.ibb.co/Y3RyXz5/2023-03-25-124544.png" width="100%" border="0">
 
 - skyBlue: 시그니처 버튼
