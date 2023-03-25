@@ -30,7 +30,7 @@
 
 <br/>
 
-## 인터페이스
+## Interface
 <img src="https://user-images.githubusercontent.com/64674174/227702311-1e2a68c8-7b02-440b-bb56-2a68c7b85073.png" width="100%" border="0">
 
 - [필수] buttonType: 스타일 정의
@@ -41,7 +41,7 @@
 
 <br/>
 
-## 컴포넌트
+## Component
 
 > 모든 페이지 & 컴포넌트에 유동적으로 사용할 공통 컴포넌트 정의
 
@@ -54,7 +54,7 @@
 
 <br/><br/>
 
-## 스타일 컴포넌트
+## Styled-components
 
 <img src="https://user-images.githubusercontent.com/64674174/227702367-9d031770-e433-4617-8cb2-4896570992e6.png" width="100%" border="0">
 
