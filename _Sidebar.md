@@ -1,4 +1,4 @@
-# :one: 🏚️ 홈
+# 1. 🏚️ 홈
 [홈으로 바로 가기](https://github.com/KDT3-Final-6/final-project-FE/wiki)
 
 # 2. 🫱🏻‍🫲🏻 팀 컨벤션
