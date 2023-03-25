@@ -53,7 +53,7 @@
 
 <br/><br/>
 
-## 스타일컴포넌트
+## 스타일 컴포넌트
 
 <img src="https://user-images.githubusercontent.com/64674174/227702367-9d031770-e433-4617-8cb2-4896570992e6.png" width="100%" border="0">
 
