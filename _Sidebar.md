@@ -15,3 +15,4 @@
 # 3. :recycle: 공통 컴포넌트 사용방법
 [전체보기](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components)
 + [파일트리](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#파일트리)
++ [인터페이스](https://github.com/KDT3-Final-6/final-project-FE/wiki/Components#인터페이스)
