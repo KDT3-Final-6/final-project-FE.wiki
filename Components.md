@@ -46,10 +46,12 @@
 
 <img src="https://i.ibb.co/GTfhzC0/2023-03-25-124425.png" width="100%" border="0">
 
+<br/>
+
 - 적용예시 `src/components/common/BarTypeItem.tsx` :point_down:
 <img src="https://i.ibb.co/pzHw3G2/2023-03-25-134458.png" width="100%" border="0">
 
-<br/>
+<br/><br/>
 
 ## 스타일 컴포넌트
 <img src="https://i.ibb.co/Y3RyXz5/2023-03-25-124544.png" width="100%" border="0">
