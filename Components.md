@@ -46,7 +46,7 @@
 
 <img src="https://i.ibb.co/GTfhzC0/2023-03-25-124425.png" width="100%" border="0">
 
-- 사용예시 `src/components/common/BarTypeItem.tsx`
+- 적용예시 `src/components/common/BarTypeItem.tsx` :point_down:
 <img src="https://i.ibb.co/pzHw3G2/2023-03-25-134458.png" width="100%" border="0">
 
 <br/>
