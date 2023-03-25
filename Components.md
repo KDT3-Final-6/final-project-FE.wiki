@@ -19,7 +19,7 @@
 
 - Button.tsx: 버튼
 - CardTypeItem.tsx: 세로 타입 카드 컴포넌트
-  - 사용예시: 홈 큐레이션 `src/components/Home/Curation.tsx`, 마이페이지 찜 `src/pages/Mypage/WishList.tsx` :point_down:
+  - 사용예시: 홈, 마이페이지 찜 `src/pages/Mypage/WishList.tsx` :point_down:
 <table align="center"><tr><td align="center" width="100%" colspan="2">cardType="cardType"</td><td align="center" width="100%">cardType="ImageCardType"</td></tr><tr><td width="33.3333%" align="center"><img src="https://i.ibb.co/hX1jZBm/2023-03-25-135413.png" height="300px" border="0"></td><td width="33.3333%" align="center"><img src="https://i.ibb.co/3k7gC5v/2023-03-25-135431.png" height="300px" border="0"></td><td width="33.3333%" align="center"><img src="https://i.ibb.co/1mhs1xR/2023-03-25-135455.png" height="300px" border="0"></td></tr></table>
 
 - HeartButton.tsx: 찜하기 하트 버튼
