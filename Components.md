@@ -10,7 +10,7 @@
 <br/>
 
 ## 파일트리
-- `src/components/common/*` :point_down:
+> `src/components/common/*` :point_down:
 <div><img src="https://user-images.githubusercontent.com/64674174/227702165-96f6c683-6af6-4e74-9f0d-fdcb1916e02f.png" border="0"></div>
 
 - BarTypeItem.tsx: 가로 타입 카드 컴포넌트
