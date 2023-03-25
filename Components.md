@@ -9,7 +9,7 @@
 
 <br/>
 
-## 🌳 파일트리 `src/components/common/*` 
+## 파일트리 `src/components/common/*` 
 <div><img src="https://user-images.githubusercontent.com/64674174/227702165-96f6c683-6af6-4e74-9f0d-fdcb1916e02f.png" border="0"></div>
 
 - BarTypeItem.tsx: 가로 타입 카드 컴포넌트
@@ -29,7 +29,7 @@
 
 <br/>
 
-## :skull: 인터페이스
+## 인터페이스
 <img src="https://user-images.githubusercontent.com/64674174/227702311-1e2a68c8-7b02-440b-bb56-2a68c7b85073.png" width="100%" border="0">
 
 - [필수] buttonType: 스타일 정의
