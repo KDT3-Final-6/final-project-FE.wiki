@@ -20,7 +20,7 @@
 - Button.tsx: 버튼
 - CardTypeItem.tsx: 세로 타입 카드 컴포넌트
   - 사용예시: 홈, 마이페이지 찜 `src/pages/Mypage/WishList.tsx` :point_down:
-<table align="center"><tr><td align="center" width="50%">cardType="cardType"</td><td align="center" width="100%">cardType="imageCardType"</td></tr><tr><td width="50%" align="center"><img src="https://i.ibb.co/3k7gC5v/2023-03-25-135431.png" height="300px" border="0"></td><td width="50%" align="center"><img src="https://i.ibb.co/1mhs1xR/2023-03-25-135455.png" height="300px" border="0"></td></tr></table>
+<table align="center"><tr><td align="center" width="50%">cardType="cardType"</td><td align="center" width="100%">cardType="imageCardType"</td></tr><tr><td width="50%" align="center"><img src="https://user-images.githubusercontent.com/64674174/234024151-33b6fbb0-6382-4cbf-90a2-453d896cfd2f.png" height="300px" border="0"></td><td width="50%" align="center"><img src="https://user-images.githubusercontent.com/64674174/234024160-28282976-1201-421f-9772-e4a33e9acf0d.png" height="300px" border="0"></td></tr></table>
 
 - HeartButton.tsx: 찜하기 하트 버튼
 - Input.tsx: 인풋
